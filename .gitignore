@@ -1,0 +1,24 @@
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker/.env
+
+# Laravel (src)
+/src/vendor/
+/src/node_modules/
+/src/.env
+/src/storage/*.log
+/src/storage/framework/cache/*/
+/src/storage/framework/sessions/*/
+/src/storage/framework/testing/*/
+/src/storage/framework/views/*/
+/src/.phpunit.cache/
+
+# Composer
+/src/composer.lock
